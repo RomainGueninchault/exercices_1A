@@ -1,0 +1,4 @@
+tags: pointer array int search
+description: "Returns a pointer to the first occurrence of 'value' in array 'arr', or NULL if not found."
+timeout: 5
+

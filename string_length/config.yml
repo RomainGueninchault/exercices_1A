@@ -1,0 +1,4 @@
+tags: string pointer char
+description: "Returns the length of a null-terminated string."
+timeout: 5
+

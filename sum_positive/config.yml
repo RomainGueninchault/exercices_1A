@@ -1,0 +1,4 @@
+tags: array int conditional
+description: "Returns the sum of all positive integers in an array."
+timeout: 5
+

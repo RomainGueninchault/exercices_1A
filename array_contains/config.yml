@@ -1,0 +1,4 @@
+tags: array int search boolean
+description: "Checks if an array contains a specific value."
+timeout: 5
+

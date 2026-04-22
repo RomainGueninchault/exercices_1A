@@ -1,0 +1,4 @@
+tags: pointer array copy
+description: "Copies elements from source array to destination array using pointers."
+timeout: 5
+

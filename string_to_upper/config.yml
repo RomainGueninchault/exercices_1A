@@ -1,0 +1,4 @@
+tags: string pointer char array
+description: "Converts a string to uppercase."
+timeout: 5
+

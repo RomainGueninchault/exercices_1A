@@ -1,0 +1,4 @@
+tags: int math divisor
+description: "Counts the number of divisors of a positive integer."
+timeout: 5
+

@@ -1,0 +1,4 @@
+tags: int conditional math
+description: "Returns the absolute value of an integer."
+timeout: 5
+

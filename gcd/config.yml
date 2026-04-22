@@ -1,0 +1,4 @@
+tags: int math algorithm
+description: "Computes the greatest common divisor of two numbers using Euclidean algorithm."
+timeout: 5
+

@@ -1,0 +1,4 @@
+tags: array int manipulation pointer
+description: "Shifts all elements of an array one position to the left, losing the first element."
+timeout: 5
+

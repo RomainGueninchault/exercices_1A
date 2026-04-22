@@ -1,0 +1,4 @@
+tags: int boolean conditional
+description: "Checks if an integer is even."
+timeout: 5
+

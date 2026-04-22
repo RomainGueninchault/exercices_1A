@@ -1,0 +1,4 @@
+tags: pointer array max
+description: "Returns a pointer to the maximum element in an array."
+timeout: 5
+

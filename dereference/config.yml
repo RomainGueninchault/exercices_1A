@@ -1,0 +1,4 @@
+tags: pointer int dereference
+description: "Dereferences a pointer and returns the value it points to."
+timeout: 5
+

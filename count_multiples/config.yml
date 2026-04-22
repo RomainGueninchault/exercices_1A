@@ -1,0 +1,4 @@
+tags: int divisor multiple
+description: "Counts how many numbers from 1 to 'n' are multiples of 'k'."
+timeout: 5
+

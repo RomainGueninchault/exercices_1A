@@ -1,0 +1,4 @@
+tags: array int
+description: "Returns the sum of all elements in an array of integers."
+timeout: 5
+

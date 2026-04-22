@@ -1,0 +1,4 @@
+tags: int math modulo
+description: "Returns the remainder of division of 'a' by 'b' (a mod b)."
+timeout: 5
+

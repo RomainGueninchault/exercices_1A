@@ -1,0 +1,4 @@
+tags: array int multiply
+description: "Returns the product of all elements in an array."
+timeout: 5
+

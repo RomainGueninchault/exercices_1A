@@ -1,0 +1,4 @@
+tags: int digit manipulation loop
+description: "Returns the sum of all digits of a positive integer."
+timeout: 5
+

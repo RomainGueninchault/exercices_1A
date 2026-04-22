@@ -1,0 +1,4 @@
+tags: array float int division
+description: "Returns the average of an array of integers as a floating point number."
+timeout: 5
+

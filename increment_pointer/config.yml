@@ -1,0 +1,4 @@
+tags: pointer int modify
+description: "Increments the value pointed to by 'ptr' by 1."
+timeout: 5
+

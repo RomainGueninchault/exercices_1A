@@ -1,0 +1,4 @@
+tags: array int search
+description: "Finds the last occurrence of a value in an array."
+timeout: 5
+

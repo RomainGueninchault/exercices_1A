@@ -1,0 +1,4 @@
+tags: pointer array void pointer
+description: "Counts elements matching a condition, using pointers for iteration."
+timeout: 5
+

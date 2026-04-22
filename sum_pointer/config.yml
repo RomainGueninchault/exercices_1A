@@ -1,0 +1,4 @@
+tags: pointer array sum
+description: "Computes the sum of an array using only pointer arithmetic (no array indexing)."
+timeout: 5
+

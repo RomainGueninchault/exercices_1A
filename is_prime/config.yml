@@ -1,0 +1,4 @@
+tags: int math prime boolean
+description: "Checks if a number is prime."
+timeout: 5
+

@@ -1,0 +1,4 @@
+tags: int digit manipulation
+description: "Checks if an integer is a palindrome."
+timeout: 5
+

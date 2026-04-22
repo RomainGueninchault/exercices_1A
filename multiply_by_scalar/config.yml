@@ -1,0 +1,4 @@
+tags: float int multiplication
+description: "Multiplies all elements in an array by a scalar value."
+timeout: 5
+

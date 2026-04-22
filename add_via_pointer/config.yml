@@ -1,0 +1,4 @@
+tags: pointer array int
+description: "Adds a value to all elements in an array using pointer arithmetic."
+timeout: 5
+

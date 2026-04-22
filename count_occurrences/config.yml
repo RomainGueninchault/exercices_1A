@@ -1,0 +1,4 @@
+tags: array int loop
+description: "Counts how many times a value appears in an array."
+timeout: 5
+

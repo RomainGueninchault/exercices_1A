@@ -1,0 +1,4 @@
+tags: array int pointer
+description: "Doubles all elements of an array in-place."
+timeout: 5
+
